@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "get-single-doc",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

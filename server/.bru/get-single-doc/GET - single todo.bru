@@ -1,0 +1,20 @@
+meta {
+  name: GET - single todo
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:5000/api/v1/todos/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 69420ccb2c70e9b28b05df84
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
